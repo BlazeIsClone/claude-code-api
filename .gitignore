@@ -1,0 +1,13 @@
+# Binary
+claude-code-api
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
